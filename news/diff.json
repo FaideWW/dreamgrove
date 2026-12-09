@@ -1,3 +1,691 @@
 {
-  "delta": []
+  "delta": [
+    {
+      "name": "Grove Guardians",
+      "id": 102693,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "2",
+          "type": "Summon Guardian",
+          "id": "111576",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "54983"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "5734"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "Unknown(-1)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Despawn When Replaced (25)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Efflorescence",
+      "id": 145205,
+      "type": "modified",
+      "talent_entry": "Restoration",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "2",
+          "type": "Summon Guardian",
+          "id": "195465",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "47649"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "3456"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fey Moonwing",
+      "id": 188083,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "274372",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "94852"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "3677"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Force of Nature",
+      "id": 248280,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "465060",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "103822"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "3097"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Star Burst",
+      "id": 356536,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "890449",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "180178"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "61"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Denizen of the Dream",
+      "id": 394076,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "1033432",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "198489"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "5509"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22), Unknown(33)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Efflorescence",
+      "id": 1232285,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "2",
+          "type": "Summon Guardian",
+          "id": "1224807",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "47649"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "3456"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frantic Frenzy",
+      "id": 1243995,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "1244516",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "247760"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6405"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Despawn When Expired (11), Unit Clutter (22)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Waking Nightmare",
+      "id": 1254168,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "1260471",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "251422"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6501"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Despawn On Summoner Death (3), Despawn When Expired (11), Despawn On Summoner Logout (17), Unit Clutter (22), Despawn When Teleporting Out Of Range (26), Unknown(36)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unseen Slash",
+      "id": 1263827,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "1274745",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "254954"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6405"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Despawn When Expired (11), Unit Clutter (22)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unseen Swipe",
+      "id": 1263902,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "1274852",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "254980"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6405"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Despawn When Expired (11), Unit Clutter (22)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sylvan Beckoning",
+      "id": 1264618,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "2",
+          "type": "Summon Guardian",
+          "id": "1276085",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "255261"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6334"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Despawn When Replaced (25)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spirit of the Thicket",
+      "id": 1264911,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "2",
+          "type": "Summon Guardian",
+          "id": "1276524",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "255363"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6334"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Despawn When Replaced (25)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Answered Calling",
+      "id": 1308399,
+      "type": "modified",
+      "fields": [],
+      "effects": [
+        {
+          "idx": "1",
+          "type": "Summon Guardian",
+          "id": "1336889",
+          "modifications": [],
+          "values": [
+            {
+              "type": "removed",
+              "key": "Misc Value"
+            },
+            {
+              "type": "removed",
+              "key": "Misc Value 2"
+            },
+            {
+              "type": "added",
+              "key": "Summon NPC ID",
+              "new": "271402"
+            },
+            {
+              "type": "added",
+              "key": "Summon Properties ID",
+              "new": "6806"
+            },
+            {
+              "type": "added",
+              "key": "Control Type",
+              "new": "Guardian (1)"
+            },
+            {
+              "type": "added",
+              "key": "Slot",
+              "new": "None (0)"
+            },
+            {
+              "type": "added",
+              "key": "Summon Flags",
+              "new": "Despawn When Expired (11), Unit Clutter (22)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
